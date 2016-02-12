@@ -29,10 +29,10 @@ tldr: everything is taken care of ;)
    * automatic MyFamily configuration
    * ContactInfo configurable
 
-## Operations
+## Ed25519 Key Renewal
 
  * easy Ed25519 key renewal
 
-  `ansible-playbook tor.yml -l renewkey` 
+  `ansible-playbook yourplaybook.yml -l renewkey` 
   
 

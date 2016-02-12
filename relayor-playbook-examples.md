@@ -4,7 +4,6 @@ relayor protects your Ed25519 master keys using tor's [OfflineMasterKey](https:/
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_signingkeylifetime_days: 90
   roles:
@@ -21,7 +20,6 @@ That is easy, just run your ansible playbook again. If you want to speedup playb
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_ContactInfo: "foo@exmple.com PGP: 0x123123123"
   roles:
@@ -33,7 +31,6 @@ If you want your instances to be named after the server's hostname on which they
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_nickname: "{{ ansible_hostname }}"
   roles:
@@ -45,7 +42,6 @@ relayor creates non-exit relays by default, becoming an exit relay is easy with 
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_ExitRelay: True
   roles:
@@ -58,7 +54,6 @@ If you are not happy with the reduced exit policy you can specify your own using
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_ExitRelay: True
     tor_ExitPolicy: "reject *:25,accept *:*"
@@ -71,7 +66,6 @@ If you want to choose your own OrPort/DirPorts (defaults: instance 1: ORPort 900
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_ports:
      - { orport: 123, dirport: 12345}
@@ -87,7 +81,6 @@ If you want to run just one instance on your entire server this can easily be ac
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_maxips: 1
     tor_ports:
@@ -101,7 +94,6 @@ relayor enables tor's DirPort by default, if you want to disable it set it to 0.
 ---
 
 - hosts: relays
-  remote_user: user123
   vars:
     tor_ports:
      - { orport: 443, dirport: 0}

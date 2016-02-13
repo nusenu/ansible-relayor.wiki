@@ -13,7 +13,7 @@ relayor protects your Ed25519 master keys by using tor's [OfflineMasterKey](http
 ## How do I renew my keys?
 That is easy, just run your ansible playbook again. If you want to speedup playbook runs that just renew your keys, you can limiting it to the **renewkey** tag (assuming that all your instances are running):
 
-`ansible-playbook yourplaybook.yml -l renewkey`
+`ansible-playbook yourplaybook.yml -t renewkey`
 
 # Setting the ContactInfo
 ```yml

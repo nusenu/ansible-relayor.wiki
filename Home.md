@@ -19,16 +19,18 @@ tldr: everything is taken care of ;)
  * (offline+online) key generation (on the ansible host)
  * transfers RSA and online Ed25519 keys to the relay
  * creates multiple tor instances on a single server (default: 2 per available IP address, configurable)
- * takes care of DataDirectory creation and filesystem permissions
- * runs every tor instance with a distinct system user
- * automatically detects/enables IPv6 support
- * startup configuration: enable all tor instances to start at boot
-    * Linux: systemd multi-instance service file (tor@.service)
-    * OpenBSD: rcctl - linking the default rc script once per tor instance
-    * FreeBSD: /etc/rc.local
- * Tor Instance Configuration (torrc)
+ * creates a system user per tor instance (every instance is run with a distinct system user)
+ * generates torrc files
    * automatic MyFamily configuration
    * ContactInfo configurable
+   * automatically detects/enables IPv6 support
+
+## Startup Configuration
+ * enable all tor instances to start at boot
+ * Linux: systemd multi-instance service file (tor@.service)
+ * OpenBSD: rcctl - linking the default rc script once per tor instance
+ * FreeBSD: /etc/rc.local
+
 
 ## Ed25519 Key Renewal
 

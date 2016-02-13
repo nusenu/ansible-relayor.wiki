@@ -1,4 +1,4 @@
-# Setting your custom key renewal interval
+# Setting your custom key lifetime
 relayor protects your Ed25519 master keys by using tor's [OfflineMasterKey](https://trac.torproject.org/projects/tor/wiki/doc/TorRelaySecurity/OfflineKeys) feature (master keys are not exposed to the relay). **Ed25519 online keys are valid for 30 days by default. Within 30 days after starting the relay the key has to be renewed, otherwise tor will shutdown.** If you'd like to use a bigger renewal interval set your preferred interval using **tor_signingkeylifetime_days** (i.e. 90 days):
 ```yml
 ---

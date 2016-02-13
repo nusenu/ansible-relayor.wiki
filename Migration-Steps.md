@@ -21,8 +21,10 @@ This will create an empty folder on the host running ansible for every tor insta
 
 instance identifiers/folders are named: **servername-ipaddress_orport**
 
-* copy your datadirs into these places
-~/.tor/offlinemasterkeys/server1-1.1.1.1_443/keys
+* copy your datadirs into these places, in the end every folder should have a keys subfolder (after you copied your datadirs into these locations). Example:
+
+
+`~/.tor/offlinemasterkeys/server1-1.1.1.1_443/keys`
 
 * test by running the complete role for a single server, i.e.:
 

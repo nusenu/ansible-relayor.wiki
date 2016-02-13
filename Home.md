@@ -32,9 +32,9 @@ tldr: everything is taken care of ;)
  * FreeBSD: /etc/rc.local
 
 
-## Ed25519 Key Renewal
+## Easy Key Renewal
 
- * easy Ed25519 key renewal
+ * easy key renewal
 
   `ansible-playbook yourplaybook.yml -t renewkey` 
   

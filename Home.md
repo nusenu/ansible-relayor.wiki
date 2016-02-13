@@ -33,6 +33,6 @@ tldr: everything is taken care of ;)
 
  * easy Ed25519 key renewal
 
-  `ansible-playbook yourplaybook.yml -l renewkey` 
+  `ansible-playbook yourplaybook.yml -t renewkey` 
   
 

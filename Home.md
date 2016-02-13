@@ -21,6 +21,7 @@ tldr: everything is taken care of ;)
  * creates multiple tor instances on a single server (default: 2 per available IP address, configurable)
  * takes care of DataDirectory creation and filesystem permissions
  * runs every tor instance with a distinct system user
+ * automatically detects/enables IPv6 support
  * startup configuration: enable all tor instances to start at boot
     * Linux: systemd multi-instance service file (tor@.service)
     * OpenBSD: rcctl - linking the default rc script once per tor instance

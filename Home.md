@@ -8,7 +8,7 @@ tldr: everything is taken care of ;)
     * RPM: enables EPEL on CentOS
     * CentOS/Fedora: takes care of SELinux configuration (enable 'tor_can_network_relay' boolean)
  * OpenBSD: 
-   * package installation via pkg_add (expects you to have the snapshot repository enabled in /etc/pkg.conf - until OpenBSD 5.9 is released)
+   * package installation via pkg_add
     * takes care of sysctl/kern.maxfiles and login.conf/openfiles-max
  * FreeBSD: 
     * installs the tor package (via pkg)

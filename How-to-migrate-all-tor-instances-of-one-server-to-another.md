@@ -4,10 +4,10 @@ A short guide on how ansible-relayor can help you migrate your existing (setup w
 There can be multiple reasons for the actual move (the reason is not relevant):
 - hoster change
 - hardware failure
-- OS re-installation 
-- server upgrade
 
-Whatever the reason was: **Make sure that your former server is not "coming back" (and using the same relay keys).** If you can not ensure that the old tor instances won't start again better create new keys (and ignore this guide).
+Whatever the reason was: **Make sure that your former server is not "coming back" (and using the same relay keys).** If you can not ensure that the old tor instances won't start again better create new keys (and ignore this guide). 
+
+If the hostname **and** IP addresses do not change you do not have to do anything just rerun your playbook.
 
 ## Why move instead of just starting from scratch?
 - it makes sense to migrate a relay because it can take quite some time to fully bootstrap a relay 

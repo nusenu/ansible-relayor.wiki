@@ -20,7 +20,7 @@ https://blog.torproject.org/blog/lifecycle-of-a-new-relay
 1. add your new server to the ansible inventory (lets call him "newserver" in this guide)
 1. tell ansible-relayor to create new but empty local DataDir folders for the instances running on the new server 
 
->ansible-playbook <your-playbook> -t createdir -l newserver
+>ansible-playbook your-playbook.yml -t createdir -l newserver
 
 1. change into the ```tor_offline_masterkey_dir```, if you didn't change this, the default location is: ~/.tor/offlinemasterkeys
 1. in that folder you should have as many subfolders for the **oldserver** as for the **newserver** (one directory per tor instance)
@@ -30,4 +30,4 @@ https://blog.torproject.org/blog/lifecycle-of-a-new-relay
 
 1. finally tell ansible-relayor to setup the newserver
 
-> ansible <your-playbook> -l newserver
+> ansible your-playbook.yml -l newserver

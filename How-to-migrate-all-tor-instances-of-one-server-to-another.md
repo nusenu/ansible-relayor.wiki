@@ -30,4 +30,4 @@ https://blog.torproject.org/blog/lifecycle-of-a-new-relay
 
 1. finally tell ansible-relayor to setup all tor instances on the newserver
 
-> ansible your-playbook.yml -l newserver
+> ansible-playbook your-playbook.yml -l newserver

@@ -28,6 +28,6 @@ https://blog.torproject.org/blog/lifecycle-of-a-new-relay
 
 > mv -T oldserver-1.1.1.1_443 newserver-1.2.3.4_443
 
-1. finally tell ansible-relayor to setup the newserver
+1. finally tell ansible-relayor to setup all tor instances on the newserver
 
 > ansible your-playbook.yml -l newserver

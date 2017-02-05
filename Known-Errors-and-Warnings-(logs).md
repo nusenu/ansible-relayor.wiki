@@ -1,3 +1,9 @@
 If you see one of these errors or warnings it is safe to ignore them:
 - https://github.com/nusenu/ansible-relayor/issues/101
 - the following task is expected to fail (most of the times): "Ensure the maintainer's generator is disabled (Debian 8 only)" 
+- [warning](https://github.com/nusenu/ansible-relayor/issues/61) about missing master key 
+
+```[warn] No key found in .../keys/ed25519_master_id_secret_key or
+.../keys/ed25519_master_id_public_key.
+[warn] Master public key was absent; inferring from public key in
+signing certificate and saving to disk.```

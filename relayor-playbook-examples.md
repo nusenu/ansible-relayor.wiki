@@ -25,7 +25,7 @@ That is easy, just run your ansible playbook again. If you want to speedup playb
   roles:
    - nusenu.relayor
 ```
-# Tor Nickname
+# Setting the Nickname
 If you want your instances to be named after the server's hostname on which they are running you can achieve that with:
 ```yml
 ---
@@ -74,15 +74,14 @@ If you want to choose your own OrPort/DirPorts (defaults: instance 1: ORPort 900
    - nusenu.relayor
 ```
 # Single Instance per Server
-relayor creates and starts two instances per available IP address by default (up to 6 instances by default).
+relayor creates and starts two instances by default.
 
-If you want to run just one instance on your entire server this can easily be achieved by setting **tor_maxips** and **tor_ports**: 
+If you want to run just one instance on your entire server this can easily be achieved by setting **tor_ports**: 
 ```yml
 ---
 
 - hosts: relays
   vars:
-    tor_maxips: 1
     tor_ports:
      - { orport: 443, dirport: 9000}
   roles:

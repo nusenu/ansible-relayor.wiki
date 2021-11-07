@@ -7,7 +7,7 @@ relayor protects your Ed25519 master keys by using tor's OfflineMasterKey featur
 
 - hosts: relays
   vars:
-    tor_config
+    tor_config:
       SigningKeyLifetime: 90 days
   roles:
    - nusenu.relayor

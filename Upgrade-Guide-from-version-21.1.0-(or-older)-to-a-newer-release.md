@@ -96,7 +96,7 @@ tor_NoExec: 0
 ```
 
 
-### starting with version 21.2.0
+### starting with version 21.2.0-alpha (or newer)
 
 Starting with version 21.2.0 most torrc options are set in the `tor_config` dictionary.
 The following options can **NOT** be set in `tor_config`: `OfflineMasterKey`, `RunAsDaemon`, `Log`, `SocksPort`, `OutboundBindAddress`, `User`, `DataDirectory`, `ORPort`, `OutboundBindAddress`, `OutboundBindAddressExit`, `DirPort`, `SyslogIdentityTag`, `PidFile`, `MetricsPort`, `MetricsPortPolicy`, `ControlSocket`, `CookieAuthentication`, `Nickname`, `ExitRelay`, `IPv6Exit`, `ExitPolicy`, `RelayBandwidthRate`, `RelayBandwidthBurst` There are other variables (see the README) that indirectly or directly set their value.

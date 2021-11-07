@@ -5,6 +5,8 @@ A new feature ([dynamically support torrc options](https://github.com/nusenu/ans
 Manual steps are required to prevent known issues but the manual steps are limited to the control node (variable renaming) and no actions are
 required on the tor relays themselves.
 
+Before starting the upgrade we recommend to run your playbook in its current state with the old relayor version once again before upgrading to ensure your systems are in a consistent state with your current configuration before upgrading.
+
 If you use any of these variables you need to use their new variable naming, if you do not use any of these variables no actions are required.
 
 * tor_signingkeylifetime_days
@@ -77,7 +79,11 @@ If you use any of these variables you need to use their new variable naming, if 
 * tor_DoSRefuseSingleHopClientRendezvous
 
 
-If you used any of these variables you need to convert them into the new form as a dictionary member of the `tor_config` dictionary without the `tor_` prefix:
+
+
+If you used any of these variables you need to convert them into the new form as a dictionary member of the `tor_config` dictionary without the `tor_` prefix.
+
+
 
 ### until and including version 21.1.0
 
@@ -87,7 +93,6 @@ example usage of variables:
 tor_signingkeylifetime_days: 20
 tor_Sandbox: 0
 tor_NoExec: 0
-tor_additional_MyFamily: "9695DFC35FFEB861329B9F1AB04C46397020CE31"
 ```
 
 
@@ -104,5 +109,6 @@ tor_config:
   SigningKeylifetime: "20 days"
   Sandbox: 0
   NoExec: 0
-  MyFamily: "9695DFC35FFEB861329B9F1AB04C46397020CE31"
 ```
+
+After changing your variables to the new format we recommend to run `ansible-playbook` in check (dry mode) and diff mode `-CD` and look for any unexpected changes in the diff output. It is possible that torrc configurations are changed but mainly due to line reordering and not due to actual changes. After verifying the diff output to be reasonable you can run the playbook without `-CD`.

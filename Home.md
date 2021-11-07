@@ -5,8 +5,6 @@ tldr: everything is taken care of ;)
 
  * Linux
     * APT: enables torproject.org's repository and installs the repo signing key
-    * RPM: enables EPEL on CentOS
-    * CentOS/Fedora: takes care of SELinux configuration (enable 'tor_can_network_relay' boolean)
  * OpenBSD: 
    * package installation via pkg_add
     * takes care of sysctl/kern.maxfiles and login.conf/openfiles-max

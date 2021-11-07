@@ -94,7 +94,7 @@ tor_additional_MyFamily: "9695DFC35FFEB861329B9F1AB04C46397020CE31"
 ### starting with version 21.2.0
 
 Starting with version 21.2.0 most torrc options are set in the `tor_config` dictionary.
-The following options can **NOT** be set in `tor_config`: `OfflineMasterKey`, `RunAsDaemon`, `Log`, `SocksPort`, `OutboundBindAddress`, `User`, `DataDirectory`, `ORPort`, `OutboundBindAddress`, `OutboundBindAddressExit`, `DirPort`, `SyslogIdentityTag`, `PidFile`, `MetricsPort`, `MetricsPortPolicy`, `ControlSocket`, `CookieAuthentication`, `Nickname`, `ExitRelay`, `IPv6Exit`, `ExitPolicy`, `RelayBandwidthRate`, `RelayBandwidthBurst`
+The following options can **NOT** be set in `tor_config`: `OfflineMasterKey`, `RunAsDaemon`, `Log`, `SocksPort`, `OutboundBindAddress`, `User`, `DataDirectory`, `ORPort`, `OutboundBindAddress`, `OutboundBindAddressExit`, `DirPort`, `SyslogIdentityTag`, `PidFile`, `MetricsPort`, `MetricsPortPolicy`, `ControlSocket`, `CookieAuthentication`, `Nickname`, `ExitRelay`, `IPv6Exit`, `ExitPolicy`, `RelayBandwidthRate`, `RelayBandwidthBurst` There are other variables (see the README) that indirectly or directly set their value.
 
 
 Starting with version 21.2.0 the above example  would look like this:

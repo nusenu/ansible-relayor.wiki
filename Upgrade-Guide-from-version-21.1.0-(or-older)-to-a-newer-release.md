@@ -9,7 +9,6 @@ Before starting the upgrade we recommend to run your playbook in its current sta
 
 If you use any of these variables you need to use their new variable naming, if you do not use any of these variables no actions are required.
 
-* tor_signingkeylifetime_days
 * tor_Sandbox
 * tor_NoExec
 * tor_additional_MyFamily
@@ -105,10 +104,11 @@ The following options can **NOT** be set in `tor_config`: `OfflineMasterKey`, `R
 Starting with version 21.2.0 the above example  would look like this:
 
 ```
+tor_signingkeylifetime_days: 20
 tor_config:
-  SigningKeylifetime: "20 days"
   Sandbox: 0
   NoExec: 0
 ```
 
-After changing your variables to the new format we recommend to run `ansible-playbook` in check (dry mode) and diff mode `-CD` and look for any unexpected changes in the diff output. It is possible that torrc configurations are changed but mainly due to line reordering and not due to actual changes. After verifying the diff output to be reasonable you can run the playbook without `-CD`.
+After changing your variables to the new format we recommend to run `ansible-playbook` in diff mode `-D` and look for any unexpected changes in the diff output. 
+It is expected that the torrc configuration files changes (some config options get reordered), but the configuration content should not change semantically.

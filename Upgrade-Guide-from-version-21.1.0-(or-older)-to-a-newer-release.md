@@ -98,10 +98,13 @@ tor_NoExec: 0
 ### starting with version 21.2.0-alpha (or newer)
 
 Starting with version 21.2.0 most torrc options are set in the `tor_config` dictionary.
-The following options can **NOT** be set in `tor_config`: `OfflineMasterKey`, `RunAsDaemon`, `Log`, `SocksPort`, `OutboundBindAddress`, `User`, `DataDirectory`, `ORPort`, `OutboundBindAddress`, `OutboundBindAddressExit`, `DirPort`, `SyslogIdentityTag`, `PidFile`, `MetricsPort`, `MetricsPortPolicy`, `ControlSocket`, `CookieAuthentication`, `Nickname`, `ExitRelay`, `IPv6Exit`, `ExitPolicy`, `RelayBandwidthRate`, `RelayBandwidthBurst` There are other variables (see the README) that indirectly or directly set their value.
+The following options can **NOT** be set in `tor_config`: 
+* `OfflineMasterKey`, `RunAsDaemon`, `Log`, `SocksPort`, `SigningKeyLifetime`, `OutboundBindAddress`, `User`, `DataDirectory`, `ORPort`, `OutboundBindAddress`, `OutboundBindAddressExit`, `DirPort`, `SyslogIdentityTag`, `PidFile`, `MetricsPort`, `MetricsPortPolicy`, `ControlSocket`, `CookieAuthentication`, `Nickname`, `ExitRelay`, `IPv6Exit`, `ExitPolicy`, `RelayBandwidthRate`, `RelayBandwidthBurst`
+
+because there are other variables (see the README) that indirectly or directly set their value.
 
 
-Starting with version 21.2.0 the above example  would look like this:
+Starting with version 21.2.0-alpha the above example  would look like this:
 
 ```
 tor_signingkeylifetime_days: 20
